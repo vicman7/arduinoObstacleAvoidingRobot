@@ -1,0 +1,19 @@
+# Arduino / PlatformIO build artifacts
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+*.d
+/.pio/
+/build/
+/dist/
+/.vscode/
+
+# macOS
+.DS_Store
+
+# logs and temp
+*.log
+*.tmp
+
